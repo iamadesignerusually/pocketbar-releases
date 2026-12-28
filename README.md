@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Deine Menüleiste, aufgeräumt.</strong><br>
-  Ein kleines natives Menüleisten-Tool für macOS 26 und Apple Silicon. Ein Chevron, dahinter alles, was gerade nicht wichtig ist.
+  Ein kleines natives Menüleisten-Tool für Apple Silicon, ab macOS 26. Ein Chevron, dahinter alles, was gerade nicht wichtig ist.
 </p>
 
 <p align="center">
@@ -17,67 +17,57 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/symbols-dark.png">
-    <img src="docs/images/symbols-light.png" width="640" alt="PocketBar, Seite Symbole: Sichtbarkeit je App">
-  </picture>
-  <br><sub>Für jede App legst du fest, ob ihr Symbol sichtbar bleibt. Alle Bilder zeigen Version 0.1.8 mit Beispieldaten.</sub>
+  <img src="docs/images/settings-bar.png" width="600" alt="PocketBar-Einstellungen, Reiter Leiste: Aufteilung der Menüleiste">
+  <br><sub>Einstellungen, Reiter „Leiste“. Alle Bilder zeigen Version 2.0.0 auf macOS 26 mit Beispieldaten.</sub>
 </p>
 
 ## Was PocketBar macht
 
-- **Ein Klick auf und zu.** Ein Linksklick auf den Chevron zeigt die versteckten Symbole, ein weiterer verbirgt sie wieder. Ein Rechtsklick öffnet die Einstellungen.
-- **Drei Bereiche.** Jedes Symbol steht auf *Immer anzeigen*, *Verstecken* oder *Nie zeigen*. Was auf *Nie zeigen* steht, bleibt auch bei offener Leiste verborgen.
-- **Profile und Fokus.** Du legst mehrere Layouts an und lässt sie über den macOS-Fokusfilter wechseln, zum Beispiel eins für Präsentationen und eins für Schreibzeit.
-- **Apple-Symbole.** WLAN, Bluetooth, Ton oder Batterie blendest du direkt in PocketBar ein und aus. WLAN und Bluetooth selbst bleiben dabei eingeschaltet.
-- **Auto-Close.** Die Leiste klappt auf Wunsch nach 3, 5, 10 oder 30 Sekunden zu, solange du kein Menü bedienst.
+- **Ein Klick auf und zu.** Ein Linksklick auf den Chevron zeigt die versteckten Symbole, ein zweiter verbirgt sie wieder. Ein Rechtsklick öffnet das Menü.
+- **Du ordnest, PocketBar versteckt.** Links vom Trenner **|** liegen die versteckten Symbole, rechts vom Chevron bleibt alles sichtbar. Du verschiebst Symbole mit ⌘-Ziehen, so wie macOS es vorsieht.
+- **Nie zeigen (optional).** Ein zweiter Trenner **‖** hält Symbole auch bei offener Leiste verborgen.
+- **Der Chevron bleibt erreichbar.** Wird er hinter die Kamera-Aussparung gedrängt, rückt PocketBar ihn wieder nach rechts.
+- **Pocket (optional).** Symbole, die hinter der Kamera-Aussparung verschwinden, öffnest du aus einer kleinen Liste unter dem Chevron.
+- **Auto-Schließen.** Nach 3, 5, 10 oder 30 Sekunden klappt die Leiste von selbst zu, solange kein Menü offen ist.
 - **Lokal.** Kein Konto, keine Telemetrie, keine Bildschirmaufnahme. Nur die Update-Prüfung fragt bei GitHub an.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/profiles-dark.png">
-    <img src="docs/images/profiles-light.png" width="560" alt="PocketBar, Seite Profile und Fokus">
-  </picture>
-  <br><sub>Profile lassen sich mit einem macOS-Fokus verknüpfen</sub>
-</p>
-
-PocketBar ordnet Symbole über die Bedienungshilfen von macOS an, mit einem kurzen ⌘-Ziehen, so wie du es von Hand machen würdest.
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/settings-general.png" width="400" alt="Reiter Allgemein: Autostart, Auto-Schließen, Tastenkürzel und Symbol"><br><sub>Allgemein: Autostart, Auto-Schließen, Kürzel, Symbol</sub></td>
+    <td width="50%" align="center"><img src="docs/images/settings-pocket.png" width="400" alt="Reiter Pocket: Liste für verdeckte Symbole und Freigabe"><br><sub>Pocket: verdeckte Symbole und Freigabe</sub></td>
+  </tr>
+</table>
 
 ## Voraussetzungen
 
 | | |
 |---|---|
-| macOS | 26 |
+| macOS | 26. Unterstützung für macOS 27 ist eingebaut, aber noch nicht auf einem echten Gerät geprüft. |
 | Chip | Apple Silicon |
-| Freigabe | Datenschutz & Sicherheit → Bedienungshilfen |
+| Freigaben | macOS 26: keine fürs Verstecken, Bedienungshilfen nur für Pocket. macOS 27: Bedienungshilfen fürs Verstecken. |
 
 ## Installation
 
 1. Lade die Datei `PocketBar-….pkg` von der [Seite der neuesten Testversion](https://github.com/iamadesignerusually/pocketbar-releases/releases/latest).
-2. Beende PocketBar, falls es schon läuft.
-3. Öffne das PKG. Hält macOS es an, klicke auf „Fertig“ und dann unter *Systemeinstellungen → Datenschutz & Sicherheit* auf „Dennoch öffnen“.
-4. Starte PocketBar aus *Programme* und klicke auf „PocketBar einrichten“.
-5. Mit „Bedienungshilfen freigeben …“ öffnest du die richtige Seite in macOS. Schalte PocketBar dort ein, danach geht es mit „Symbole auswählen“ weiter.
+2. Öffne das PKG. Hält macOS es an, klicke auf „Fertig“ und dann unter *Systemeinstellungen → Datenschutz & Sicherheit* auf „Dennoch öffnen“.
+3. Starte PocketBar aus *Programme*. Klicke im Willkommensfenster auf „Weiter“ und dann auf „Jetzt anordnen“.
+4. Halte ⌘ gedrückt und ziehe die Symbole, die immer sichtbar bleiben sollen, rechts neben den Chevron. „Fertig“ schließt die Leiste.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/welcome-dark.png">
-    <img src="docs/images/welcome-light.png" width="560" alt="PocketBar beim ersten Start">
-  </picture>
-  <br><sub>Der erste Start</sub>
+  <img src="docs/images/welcome.png" width="480" alt="Willkommensfenster: Deine Menüleiste, aufgeräumt">
 </p>
 
-Neue Versionen prüft PocketBar anschließend selbst und installiert sie auf Wunsch beim Beenden. Beides lässt sich unter *Allgemein* ausschalten.
+Neue Versionen prüft PocketBar anschließend selbst und installiert sie. Beides lässt sich unter *Info* ausschalten.
+
+**Du kommst von 0.1.8?** Das Update kommt über PocketBar selbst. Profile, der Fokusfilter und das Ein- und Ausblenden von Apple-Symbolen fallen weg, und deine Anordnung wird nicht übernommen. Ordne die Symbole nach dem Update einmal neu.
 
 ## Freigabe reparieren
 
-Die Testfassungen sind noch nicht notarisiert. macOS kann nach Updates erneut eine Bedienungshilfen-Freigabe verlangen, auch wenn der Schalter noch auf *an* steht. Dann hilft „Freigabe zurücksetzen …“ unter *Allgemein → Bedienungshilfen*: PocketBar entfernt nur den eigenen Eintrag, macOS fragt neu, und du schaltest PocketBar einmal wieder ein. Im Terminal geht dasselbe so:
+Die Testfassungen sind noch nicht notarisiert. macOS kann nach Updates erneut eine Bedienungshilfen-Freigabe verlangen, auch wenn der Schalter noch auf *an* steht. Setze sie dann unter *Pocket* zurück und erteile sie neu. PocketBar entfernt dabei nur den eigenen Eintrag. Im Terminal geht dasselbe so:
 
 ```sh
 tccutil reset Accessibility app.chevron.utility
 ```
-
-Das Verhalten mit echten Menüleistensymbolen wird noch praktisch geprüft.
 
 ## Über dieses Repository
 
